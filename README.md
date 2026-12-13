@@ -9,6 +9,8 @@ Creamos un archivo con código en Python que, mediante `print`, devuelva "Hola M
 
 Para ello, vamos a usar Visual Studio Code. En la siguiente captura de pantalla podremos ver el código:
 
+![Archivo Python](./images/visualstudio.png)
+
 ---
 
 ### Conectar con la comunidad en redes sociales. Dos opciones a elegir.
